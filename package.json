@@ -1,0 +1,37 @@
+{
+  "name": "get-it",
+  "version": "1.0.0",
+  "description": "GET IT — E-Commerce & Express Delivery Management Platform",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "server": "node backend/server.js",
+    "client": "npm run dev --prefix frontend",
+    "build:client": "npm run build --prefix frontend",
+    "dev": "concurrently \"node backend/server.js\" \"npm run dev --prefix frontend\"",
+    "init:env": "node backend/scripts/initEnv.js",
+    "admin:create": "node backend/scripts/createAdmin.js",
+    "demo:purge": "node backend/scripts/purgeDemoAccounts.js",
+    "test": "node test_production.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "better-sqlite3": "^11.8.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  },
+  "keywords": [
+    "ecommerce",
+    "delivery-management",
+    "socket-io",
+    "sqlite",
+    "react"
+  ],
+  "license": "ISC"
+}
